@@ -1,0 +1,33 @@
+name: Sync Hugging Face Space
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'hf_space/**'
+      - '.github/workflows/sync-hf-space.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-hf-space-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: huggingface/hub-sync@v0.4.0
+        with:
+          github_repo_id: ${{ github.repository }}
+          huggingface_repo_id: tanvse161507/tuan-anh-nv
+          hf_token: ${{ secrets.HF_TOKEN }}
+          repo_type: space
+          space_sdk: static
+          subdirectory: hf_space
+          private: false
+          delete_removed: true

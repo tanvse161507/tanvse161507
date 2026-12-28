@@ -3,6 +3,7 @@
 **Systems & AI Software Engineer** — AI Agent Infrastructure · Quantitative Systems · Offline-First Desktop Software
 
 [![GitHub](https://img.shields.io/badge/GitHub-tanvse161507-181717?style=flat-square&logo=github)](https://github.com/tanvse161507)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-tanvse161507-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/tanvse161507)
 [![Followers](https://img.shields.io/github/followers/tanvse161507?style=flat-square&logo=github&label=Followers&color=0969da)](https://github.com/tanvse161507?tab=followers)
 [![Stars](https://img.shields.io/github/stars/tanvse161507?style=flat-square&logo=github&label=Stars&color=d29922)](https://github.com/tanvse161507?tab=repositories)
 

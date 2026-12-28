@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tuan Anh NV — Systems &amp; AI Software Engineer</title>
+  <meta name="description" content="Portfolio & Open-Source Hub for Tuan Anh NV — AI Agent Infrastructure, Quantitative Systems, and Offline-First Desktop Software." />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --bg-elev: #111827;
+      --card: #151c2c;
+      --card-hover: #1a2338;
+      --border: #243047;
+      --text: #e6edf7;
+      --muted: #9aa7bd;
+      --accent: #60a5fa;
+      --accent-2: #818cf8;
+      --hf: #ffd21e;
+      --ok: #34d399;
+      --radius: 14px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background:
+        radial-gradient(900px 420px at 15% -10%, rgba(99, 102, 241, 0.18), transparent 60%),
+        radial-gradient(800px 380px at 88% 0%, rgba(56, 189, 248, 0.14), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .hero {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      padding: 30px;
+      background: linear-gradient(145deg, rgba(21, 28, 44, 0.94), rgba(15, 21, 34, 0.96));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      flex-wrap: wrap;
+    }
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      border: 2px solid rgba(96, 165, 250, 0.45);
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--bg-elev);
+    }
+    .hero-body { flex: 1; min-width: 260px; }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ok);
+      margin-bottom: 6px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--ok);
+      box-shadow: 0 0 10px rgba(52, 211, 153, 0.7);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(28px, 4vw, 38px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .tagline {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+    }
+    .btn:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+      border-color: var(--accent);
+      background: var(--card-hover);
+    }
+    .btn-hf {
+      background: var(--hf);
+      color: #111827;
+      border-color: #eab308;
+    }
+    .btn-hf:hover { background: #ffe055; border-color: #facc15; color: #0b0f19; }
+    .btn-primary {
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      border-color: rgba(129, 140, 248, 0.6);
+      color: #fff;
+    }
+    .btn-primary:hover { background: linear-gradient(135deg, #3b82f6, #6366f1); color: #fff; }
+    section { margin-top: 38px; }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid rgba(36, 48, 71, 0.8);
+      padding-bottom: 8px;
+    }
+    h2 {
+      margin: 0;
+      font-size: 20px;
+      letter-spacing: -0.01em;
+    }
+    .section-note { font-size: 13px; color: var(--muted); }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.16s ease, transform 0.16s ease, background 0.16s ease;
+    }
+    .card:hover {
+      border-color: rgba(96, 165, 250, 0.55);
+      background: var(--card-hover);
+      transform: translateY(-2px);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .icon-box {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(96, 165, 250, 0.12);
+      border: 1px solid rgba(96, 165, 250, 0.25);
+      color: var(--accent);
+    }
+    .card h3 { margin: 0; font-size: 17px; line-height: 1.3; }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      font-size: 11.5px;
+      font-weight: 600;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.7);
+      color: #cbd5e1;
+      white-space: nowrap;
+    }
+    .badge-ver { border-color: rgba(52, 211, 153, 0.45); color: #6ee7b7; background: rgba(16, 185, 129, 0.12); }
+    .badge-lic { border-color: rgba(96, 165, 250, 0.45); color: #93c5fd; background: rgba(59, 130, 246, 0.12); }
+    .badge-priv { border-color: rgba(168, 85, 247, 0.45); color: #d8b4fe; background: rgba(168, 85, 247, 0.12); }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 2px;
+    }
+    .pill {
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 500;
+      background: #0f1625;
+      border: 1px solid var(--border);
+      color: #d6e0f0;
+    }
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 8px;
+    }
+    .stack-group { margin-bottom: 14px; }
+    .stack-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .footer {
+      margin-top: 46px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/269916578?v=4" alt="Tuan Anh NV avatar" />
+      <div class="hero-body">
+        <div class="kicker"><span class="dot"></span>Open-Source &amp; Systems Portfolio</div>
+        <h1>Tuan Anh NV</h1>
+        <p class="tagline"><strong>Systems &amp; AI Software Engineer</strong> — AI Agent Infrastructure · Quantitative Systems · Offline-First Desktop Software</p>
+        <div class="cta-row">
+          <a class="btn btn-hf" href="https://huggingface.co/tanvse161507" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><circle cx="9" cy="10" r="1" fill="currentColor"/><circle cx="15" cy="10" r="1" fill="currentColor"/></svg>
+            Hugging Face Profile
+          </a>
+          <a class="btn btn-primary" href="https://github.com/tanvse161507" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+            GitHub (@tanvse161507)
+          </a>
+          <a class="btn" href="https://github.com/tanvse161507?tab=repositories" target="_blank" rel="noopener">All Repositories</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-head">
+        <h2>Focus Areas</h2>
+        <span class="section-note">Core engineering pillars</span>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          </div>
+          <h3>AI Agent &amp; Developer Infrastructure</h3>
+          <p>Designing Model Context Protocol (MCP) servers, local OpenAI-compatible gateways, strict-CSP offline UI panels, and multi-provider LLM routing proxies.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+          </div>
+          <h3>Quantitative Trading &amp; Autonomous Systems</h3>
+          <p>Engineering high-throughput <strong>Rust</strong> quant cores and native <code>egui</code> operations cockpits paired with <strong>Python</strong> multi-agent orchestration, replay/backtest pipelines, and automated risk circuit breakers.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z"/></svg>
+          </div>
+          <h3>Commercial Offline-First Software</h3>
+          <p>Building production Windows desktop and cross-platform POS suites for zero-downtime operations — compiled binaries, additive SQLite migrations, centralized licensing, and Tailscale sync.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Open-Source Projects</h2>
+        <span class="section-note">Auto-synced from GitHub via <code>hub-sync</code></span>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-top">
+            <h3>gemini-web-mcp-bridge</h3>
+            <div style="display:flex;gap:6px;flex-wrap:wrap">
+              <span class="badge badge-ver">v0.4.1</span>
+              <span class="badge badge-lic">MIT</span>
+            </div>
+          </div>
+          <p>MCP server + offline strict-CSP UI panel and OpenAI-compatible 0-token bridge connecting Google Gemini Web with Antigravity (IDE, App &amp; CLI).</p>
+          <div class="pills">
+            <span class="pill">Python</span>
+            <span class="pill">MCP</span>
+            <span class="pill">Local Server</span>
+            <span class="pill">127.0.0.1:8781</span>
+          </div>
+          <div class="card-links">
+            <a class="btn btn-hf" href="https://huggingface.co/spaces/tanvse161507/gemini-web-mcp-bridge" target="_blank" rel="noopener">Open HF Space</a>
+            <a class="btn" href="https://github.com/tanvse161507/gemini-web-mcp-bridge" target="_blank" rel="noopener">GitHub Repo</a>
+            <a class="btn" href="https://github.com/tanvse161507/gemini-web-mcp-bridge/releases/latest" target="_blank" rel="noopener">Releases</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>antigravity-add-model</h3>
+            <div style="display:flex;gap:6px;flex-wrap:wrap">
+              <span class="badge badge-ver">v2.3.0</span>
+              <span class="badge badge-lic">Apache-2.0</span>
+            </div>
+          </div>
+          <p>Custom model enabler, local proxy router, optional gateway dashboard, bilingual EN/VI UI, and 1-click Windows diagnostics for Antigravity Desktop (<code>2.43+</code>) &amp; IDE.</p>
+          <div class="pills">
+            <span class="pill">TypeScript</span>
+            <span class="pill">Electron</span>
+            <span class="pill">Node.js</span>
+            <span class="pill">EN / VI UI</span>
+          </div>
+          <div class="card-links">
+            <a class="btn btn-hf" href="https://huggingface.co/spaces/tanvse161507/antigravity-add-model" target="_blank" rel="noopener">Open HF Space</a>
+            <a class="btn" href="https://github.com/tanvse161507/antigravity-add-model" target="_blank" rel="noopener">GitHub Repo</a>
+            <a class="btn" href="https://github.com/tanvse161507/antigravity-add-model/releases" target="_blank" rel="noopener">Releases</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Private &amp; Commercial Systems</h2>
+        <span class="section-note">Architectural overview only (source kept private)</span>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-top">
+            <h3>Quantitative Trading Engine &amp; Operations Cockpit</h3>
+            <span class="badge badge-priv">Private</span>
+          </div>
+          <p>Multi-agent algorithmic trading system with a native Rust quant core (<code>cdylib</code>) and desktop operations cockpit, automated market-replay/backtest forge, exchange execution gateway, risk circuit breakers, and Telegram ops control.</p>
+          <div class="pills">
+            <span class="pill">Rust</span>
+            <span class="pill">egui</span>
+            <span class="pill">Python</span>
+            <span class="pill">SQLite</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <h3>Offline-First Sports Venue POS &amp; Licensing Suite</h3>
+            <span class="badge badge-priv">Commercial</span>
+          </div>
+          <p>Commercial multi-venue POS &amp; booking software built for uninterrupted offline operation — unified Windows installers, safe additive DB migrations, online web/mobile booking bridges, Tailscale connectivity, and centralized license key management.</p>
+          <div class="pills">
+            <span class="pill">Python</span>
+            <span class="pill">Rust</span>
+            <span class="pill">SQLite</span>
+            <span class="pill">Nuitka</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Tech Stack</h2>
+        <span class="section-note">Production languages, AI infra &amp; delivery tooling</span>
+      </div>
+      <div class="card">
+        <div class="stack-group">
+          <div class="stack-label">Languages</div>
+          <div class="pills">
+            <span class="pill">Rust</span>
+            <span class="pill">Python</span>
+            <span class="pill">TypeScript</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">PowerShell</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <div class="stack-label">AI &amp; Quant Infrastructure</div>
+          <div class="pills">
+            <span class="pill">Model Context Protocol (MCP)</span>
+            <span class="pill">egui / eframe</span>
+            <span class="pill">OpenAI API</span>
+            <span class="pill">Anthropic</span>
+            <span class="pill">Ollama</span>
+          </div>
+        </div>
+        <div class="stack-group" style="margin-bottom:0">
+          <div class="stack-label">Systems &amp; Delivery</div>
+          <div class="pills">
+            <span class="pill">Node.js</span>
+            <span class="pill">Electron</span>
+            <span class="pill">SQLite</span>
+            <span class="pill">Docker</span>
+            <span class="pill">Tailscale</span>
+            <span class="pill">Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>Open to technical discussions, feedback, and pull requests on <a href="https://github.com/tanvse161507/gemini-web-mcp-bridge/issues" target="_blank" rel="noopener">gemini-web-mcp-bridge</a> and <a href="https://github.com/tanvse161507/antigravity-add-model/issues" target="_blank" rel="noopener">antigravity-add-model</a>.</div>
+      <div>Mirrored from <a href="https://github.com/tanvse161507/tanvse161507" target="_blank" rel="noopener">tanvse161507/tanvse161507</a></div>
+    </footer>
+  </main>
+</body>
+</html>
